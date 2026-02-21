@@ -1,0 +1,64 @@
+
+[STATE] IDLE - Agent on standby...
+System activated. Starting environmental scan.
+
+[STATE] SENSORING - Scanning for disasters...
+Sensor Report: fire | Severity: 10
+
+[STATE] ASSESSING - Evaluating severity...
+Disaster: fire | Severity: 10
+CRITICAL severity - Full response required
+
+[STATE] COORDINATING - Planning response...
+Goals Created: 3
+Resources Allocated: Rescue Team, Medical Unit, Security Personnel
+
+[STATE] RESCUING - Executing operations...
+[1/3] Executing: rescue_victims
+Completed: rescue_victims
+[2/3] Executing: provide_medical_aid
+Completed: provide_medical_aid
+[3/3] Executing: secure_area
+Completed: secure_area
+Mission completed successfully!
+Returning to SENSORING state.
+
+[STATE] SENSORING - Scanning for disasters...
+Sensor Report: storm | Severity: 7
+
+[STATE] ASSESSING - Evaluating severity...
+Disaster: storm | Severity: 7
+CRITICAL severity - Full response required
+
+[STATE] COORDINATING - Planning response...
+Goals Created: 3
+Resources Allocated: Rescue Team, Medical Unit, Security Personnel
+
+[STATE] RESCUING - Executing operations...
+[1/3] Executing: rescue_victims
+Completed: rescue_victims
+[2/3] Executing: provide_medical_aid
+Completed: provide_medical_aid
+[3/3] Executing: secure_area
+Completed: secure_area
+Mission completed successfully!
+Returning to SENSORING state.
+
+[STATE] SENSORING - Scanning for disasters...
+Sensor Report: flood | Severity: 4
+
+[STATE] ASSESSING - Evaluating severity...
+Disaster: flood | Severity: 4
+MODERATE severity - Focused response
+
+[STATE] COORDINATING - Planning response...
+Goals Created: 2
+Resources Allocated: Rescue Team
+
+[STATE] RESCUING - Executing operations...
+[1/2] Executing: rescue_victims
+Completed: rescue_victims
+[2/2] Executing: provide_aid
+
+
+System shutdown
